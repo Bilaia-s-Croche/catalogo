@@ -10,7 +10,7 @@ ARQUIVO_SAIDA = "index.html"
 
 # Coloque seus links reais aqui:
 LINK_WHATSAPP = "https://wa.me/556792642232"
-LINK_INSTAGRAM = "https://www.instagram.com/bilaias_croche/"
+LINK_INSTAGRAM = "https://www.instagram.com/bilaias_crochet/?hl=pt-br"
 # ==============================================================
 
 def formatar_moeda(valor):
@@ -94,6 +94,7 @@ def main():
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bilaia's Crochet Fashion | Catálogo</title>
+    <link rel="icon" type="image/png" href="{ARQUIVO_LOGO}">
     <style>
         :root {{
             --preto: #111111;
